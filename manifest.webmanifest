@@ -1,0 +1,16 @@
+{
+  "name": "이안의 포켓몬 게임 센터",
+  "short_name": "이안 게임센터",
+  "description": "루키 트레이너 이안이의 포켓몬 미니게임 모음 아케이드",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#facc15",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

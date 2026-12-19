@@ -1,0 +1,48 @@
+[
+  {
+    "id": "pokemon-maze-3d",
+    "title": "피카츄 3D 자연 미로 대모험",
+    "subtitle": "포켓몬 구출작전 v3",
+    "description": "3D 자연 미로 속에서 길 잃은 포켓몬 9마리를 구출하고, 코인을 모아 10마리 파트너를 만나 보세요!",
+    "category": "3D 어드벤처",
+    "badge": "3D 캐릭터 업그레이드",
+    "gradient": "from-emerald-500 via-teal-600 to-sky-700",
+    "accent": "#34d399",
+    "sprites": ["pikachu", "charizard", "mewtwo"],
+    "localUrl": "../ian-pokemon-maze/index.html",
+    "webUrl": "https://js-study626.github.io/ian-pokemon-maze/",
+    "passHub": true,
+    "controls": "클릭·방향키·터치 D-Pad"
+  },
+  {
+    "id": "pocket-block-3d",
+    "title": "포켓 블록 어드벤처 3D",
+    "subtitle": "지우 & 드림팀 4마리 포획·비행",
+    "description": "지우와 함께 블록 비밀기지를 짓고, 썬더볼트·갸라도스·레쿠쟈를 잡아 하늘과 바다를 누벼 보세요!",
+    "category": "3D 어드벤처",
+    "badge": "NEW · 지우 & 3D 캐릭터",
+    "gradient": "from-amber-400 via-orange-500 to-rose-600",
+    "accent": "#facc15",
+    "sprites": ["ash", "rayquaza", "gyarados"],
+    "localUrl": "../ian-pocket-block/index.html",
+    "webUrl": "https://js-study626.github.io/ian-pocket-block/",
+    "passHub": true,
+    "controls": "원클릭 이동 · 쌓기 · 비행"
+  },
+  {
+    "id": "pokemon-damagochi",
+    "title": "포켓몬 다마고치",
+    "subtitle": "나만의 포켓몬 키우기",
+    "description": "먹이를 주고 함께 놀아 주며 사랑스러운 포켓몬 파트너를 건강하게 키워 보세요!",
+    "category": "육성",
+    "badge": "LIVE · 웹 배포 완료",
+    "gradient": "from-violet-500 via-purple-600 to-fuchsia-600",
+    "accent": "#c084fc",
+    "sprites": ["eevee", "snorlax", "squirtle"],
+    "localUrl": "https://poketmon-damagochi.vercel.app",
+    "webUrl": "https://poketmon-damagochi.vercel.app",
+    "passHub": false,
+    "openNewTab": false,
+    "controls": "터치·클릭 육성 & 저장"
+  }
+]
