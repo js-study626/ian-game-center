@@ -2,32 +2,32 @@
   {
     "id": "pokemon-maze-3d",
     "title": "피카츄 3D 자연 미로 대모험",
-    "subtitle": "v4 · 5개 지역 테마 & 6가지 난이도 기믹",
-    "description": "상록숲부터 별빛 신전까지! 부스트·열쇠·워프·순찰 드론을 돌파해 9마리를 구출하고 파트너 특수능력을 해금해요!",
+    "subtitle": "v4 · 5개 지역 · ⏱️ 타임어택 & 6가지 기믹",
+    "description": "상록숲부터 별빛 신전까지! 구출 +6초 타임어택, 부스트·열쇠·워프·순찰 드론을 돌파해 신기록에 도전해요!",
     "category": "3D 어드벤처",
-    "badge": "v4 대폭 업그레이드!",
+    "badge": "v4 타임어택 · 신기록!",
     "gradient": "from-emerald-500 via-teal-600 to-sky-700",
     "accent": "#34d399",
     "sprites": ["pikachu", "charizard", "mewtwo"],
     "localUrl": "../ian-pokemon-maze/index.html",
     "webUrl": "https://js-study626.github.io/ian-pokemon-maze/",
     "passHub": true,
-    "controls": "WASD·방향키·D-Pad · 콤보·별점"
+    "controls": "WASD·방향키·D-Pad · 타임어택"
   },
   {
     "id": "pocket-block-3d",
     "title": "포켓 블록 어드벤처 3D",
-    "subtitle": "v2 · 마인크래프트 × 포켓몬 5챕터",
-    "description": "5마리 중 첫 파트너를 고르고, 자원 채집·조합·비밀기지 건설·낮과 밤 모험으로 구름 위 하늘섬 뮤츠에 도전해요!",
+    "subtitle": "v3 · 8레벨 배지 · 23종 포켓몬 · 로켓단 대결!",
+    "description": "지우와 함께 8개 체육관 배지를 모으고, 로사·로이 로켓단을 물리치며 23종 포켓몬 능력으로 하늘섬 뮤츠에 도전해요!",
     "category": "3D 어드벤처",
-    "badge": "v2 마인크래프트 × 포켓몬!",
+    "badge": "v3 8레벨 & 로켓단 대결!",
     "gradient": "from-amber-400 via-orange-500 to-rose-600",
     "accent": "#facc15",
-    "sprites": ["ash", "rayquaza", "snorlax"],
+    "sprites": ["ash", "rayquaza", "dragonite"],
     "localUrl": "../ian-pocket-block/index.html",
     "webUrl": "https://js-study626.github.io/ian-pocket-block/",
     "passHub": true,
-    "controls": "채집·조합대·낮/밤·하늘 비행"
+    "controls": "8레벨 맵 · 조합대 · 로켓단 배틀"
   },
   {
     "id": "pokemon-damagochi",
