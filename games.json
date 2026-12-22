@@ -10,7 +10,9 @@
     "badge": "v4 타임어택 · 신기록!",
     "gradient": "from-emerald-500 via-teal-600 to-sky-700",
     "accent": "#34d399",
-    "sprites": ["pikachu"],
+    "sprites": [
+      "pikachu"
+    ],
     "localUrl": "../ian-pokemon-maze/index.html",
     "webUrl": "https://js-study626.github.io/ian-pokemon-maze/",
     "passHub": true,
@@ -27,7 +29,9 @@
     "badge": "v4 설계도 건축 · 하우스!",
     "gradient": "from-amber-400 via-orange-500 to-rose-600",
     "accent": "#facc15",
-    "sprites": ["ash"],
+    "sprites": [
+      "ash"
+    ],
     "localUrl": "../ian-pocket-block/index.html",
     "webUrl": "https://js-study626.github.io/ian-pocket-block/",
     "passHub": true,
@@ -44,11 +48,32 @@
     "badge": "LIVE · 웹 배포 완료",
     "gradient": "from-violet-500 via-purple-600 to-fuchsia-600",
     "accent": "#c084fc",
-    "sprites": ["eevee"],
+    "sprites": [
+      "eevee"
+    ],
     "localUrl": "https://poketmon-damagochi.vercel.app",
     "webUrl": "https://poketmon-damagochi.vercel.app",
     "passHub": false,
     "openNewTab": false,
     "controls": "터치·클릭 육성 & 저장"
+  },
+  {
+    "id": "pokemon-slingshot",
+    "title": "1인칭 피카츄 새총 대모험",
+    "subtitle": "10단계 · 1인칭 시점 · ⚡ 백만볼트 & 포켓몬 10종",
+    "description": "1인칭 새총으로 피카츄를 쏘아 모래두지·삐딱구리·우파·통통코 등 10종 포켓몬과 10단계 초원 스테이지를 클리어해요!",
+    "category": "슈팅",
+    "cover": "slingshot",
+    "coverTag": "🎯 1인칭 새총 슈팅",
+    "badge": "NEW · 10단계 무제한 발사!",
+    "gradient": "from-sky-400 via-blue-500 to-indigo-600",
+    "accent": "#38bdf8",
+    "sprites": [
+      "pikachu"
+    ],
+    "localUrl": "../poketmon_slingshot/index.html",
+    "webUrl": "https://js-study626.github.io/poketmon_slingshot/",
+    "passHub": true,
+    "controls": "스페이스·발사 버튼·마우스/터치 · 백만볼트"
   }
 ]
