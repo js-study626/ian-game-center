@@ -2,12 +2,12 @@
   {
     "id": "pokemon-ar-juice-tycoon",
     "title": "지우의 AR 포켓몬 주스 가게",
-    "subtitle": "v3 · 3D 지우 워킹 · 📷 실제 카메라 AR · 🛍️ 타이쿤 상점",
+    "subtitle": "v4 · 3D 지우 탐색 · 🎯 타이밍 캐치 · 🏆 수익 레벨업",
     "description": "실제 카메라로 우리 집을 비추며 지우와 포켓몬이 랜덤 재료를 주스 볼로 잡고, 아이언테일·100만볼트로 주스를 만들어 가게를 키워요!",
     "category": "AR 타이쿤",
     "cover": "juice",
     "coverTag": "📷 실제 카메라 AR",
-    "badge": "v3 · 3D 지우 워킹 AR!",
+    "badge": "v4 · 숨은 과일 레이더 · 타이밍 캐치!",
     "gradient": "from-amber-400 via-pink-500 to-sky-500",
     "accent": "#fbbf24",
     "sprites": [
