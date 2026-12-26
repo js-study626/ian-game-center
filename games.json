@@ -1,4 +1,24 @@
-[
+﻿[
+  {
+    "id": "pokemon-ar-juice-tycoon",
+    "title": "지우의 AR 포켓몬 주스 가게",
+    "subtitle": "실제 카메라 AR · 🔴 열매 볼 캐치 · 🛍️ 타이쿤 상점",
+    "description": "실제 카메라로 우리 집을 비추며 지우와 포켓몬이 랜덤 재료를 주스 볼로 잡고, 아이언테일·100만볼트로 주스를 만들어 가게를 키워요!",
+    "category": "AR 타이쿤",
+    "cover": "juice",
+    "coverTag": "📷 실제 카메라 AR",
+    "badge": "NEW · AR 주스 타이쿤!",
+    "gradient": "from-amber-400 via-pink-500 to-sky-500",
+    "accent": "#fbbf24",
+    "sprites": [
+      "ash",
+      "pikachu"
+    ],
+    "localUrl": "../pokemon-ar-juice-tycoon/index.html",
+    "webUrl": "https://js-study626.github.io/pokemon-ar-juice-tycoon/",
+    "passHub": true,
+    "controls": "실제 카메라 AR · 볼 던지기 · 아이언테일 · 100만볼트"
+  },
   {
     "id": "pokemon-maze-3d",
     "title": "피카츄 3D 자연 미로 대모험",
